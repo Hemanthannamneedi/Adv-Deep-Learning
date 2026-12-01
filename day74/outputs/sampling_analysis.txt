@@ -1,0 +1,63 @@
+LLM SAMPLING STRATEGIES COMPARISON
+============================================================
+
+Method: Greedy Decoding
+------------------------------------------------------------
+Artificial intelligence is changing the world because it's changing the way we think about the world.
+
+The world is changing because it's changing the way we think about the world.
+
+The world is changing because it's changing the way we think about the world.
+
+The world is changing because it's changing the way we
+
+Method: Low Temperature
+------------------------------------------------------------
+Artificial intelligence is changing the world because it's changing the way we think about the world.
+
+The world is changing because we're changing the way we think about the world.
+
+The world is changing because we're changing the way we think about the world.
+
+The world is changing because we're changing the way we
+
+Method: High Temperature
+------------------------------------------------------------
+Artificial intelligence is changing the world because more and more work is required in operating more computation parts, translating computatoonal functions into weirder roles for clients. For this reason ACM SIGSA goes a step further. Without CRYAs cambered as bands smoring hisers and shaken five feet out were tricky. Bgers
+
+Method: Top-k Sampling
+------------------------------------------------------------
+Artificial intelligence is changing the world because of our ability to create new worlds.
+
+The technology is advancing like a new disease.
+
+There are four main areas where artificial intelligence is advancing:
+
+Automated navigation is advancing quickly.
+
+Human-computer interactions are rapidly becoming more human-controlled.
+
+AI is advancing
+
+Method: Top-p Sampling
+------------------------------------------------------------
+Artificial intelligence is changing the world because of our ability to create new algorithms.
+
+The science is moving fast and new algorithms are being developed. The early predictions were that artificial intelligence could evolve into a huge and complex system with thousands of different functions. However, this has not happened yet and it's only recently that new problems are being
+
+Method: Frequency Penalty
+------------------------------------------------------------
+Artificial intelligence is changing the world because of our ability to create new theories and more sustainable lifestyles, experts say.
+
+It's also making it harder to act responsibly in the face of an increasingly dangerous climate.
+
+The CRISPR cDNA library is among a growing body of scientific research showing that certain species can detect DNA changes
+
+Method: Presence Penalty
+------------------------------------------------------------
+Artificial intelligence is changing the world because of our ability to create new theories and more sustainable lifestyles, experts say.
+
+It's also making it harder to act responsibly in the face of an increasingly dangerous climate.
+
+The CRISPR cDNA library is among a growing body of scientific research showing that certain species can detect DNA changes
+
