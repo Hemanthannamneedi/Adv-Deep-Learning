@@ -1,0 +1,12 @@
+
+torch
+transformers
+peft
+accelerate
+sentencepiece
+protobuf
+fastapi
+uvicorn
+pydantic
+requests
+tqdm

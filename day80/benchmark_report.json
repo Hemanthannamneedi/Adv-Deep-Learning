@@ -1,0 +1,45 @@
+{
+    "summary": {
+        "total_requests": 5,
+        "average_latency_ms": 367.19,
+        "maximum_latency_ms": 763.67,
+        "minimum_latency_ms": 176.99
+    },
+    "results": [
+        {
+            "prompt": "What is Python?",
+            "response": "Python programming assistant",
+            "latency_ms": 235.83,
+            "output_words": 3,
+            "words_per_second": 12.72
+        },
+        {
+            "prompt": "Explain Python lists.",
+            "response": "Describe the list of lists.",
+            "latency_ms": 379.54,
+            "output_words": 5,
+            "words_per_second": 13.17
+        },
+        {
+            "prompt": "What is object-oriented programming?",
+            "response": "Object-oriented programming",
+            "latency_ms": 279.93,
+            "output_words": 2,
+            "words_per_second": 7.14
+        },
+        {
+            "prompt": "Explain FastAPI.",
+            "response": "The FastAPI is a Python programming language.",
+            "latency_ms": 763.67,
+            "output_words": 7,
+            "words_per_second": 9.17
+        },
+        {
+            "prompt": "What is a REST API?",
+            "response": "REST API",
+            "latency_ms": 176.99,
+            "output_words": 2,
+            "words_per_second": 11.3
+        }
+    ]
+}

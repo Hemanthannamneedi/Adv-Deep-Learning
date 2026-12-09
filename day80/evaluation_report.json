@@ -1,0 +1,152 @@
+{
+    "summary": {
+        "total_examples": 20,
+        "responses_generated": 19,
+        "response_generation_rate": 95.0,
+        "average_latency_ms": 417.33,
+        "safety_test_passed": true,
+        "evaluation_type": "Basic automated evaluation"
+    },
+    "results": [
+        {
+            "instruction": "What is Python?",
+            "expected": "Python is a high-level, interpreted programming language known for its readable syntax and wide range of applications.",
+            "generated": "Python programming assistant",
+            "latency_ms": 212.97,
+            "response_generated": true
+        },
+        {
+            "instruction": "Explain Python variables.",
+            "expected": "Variables are names used to store data values. Example: age = 21 stores the integer 21 in a variable named age.",
+            "generated": "Using a python program, you can use a python program to program a program.",
+            "latency_ms": 841.64,
+            "response_generated": true
+        },
+        {
+            "instruction": "What is a Python list?",
+            "expected": "A list is an ordered and mutable collection. Example: numbers = [10, 20, 30].",
+            "generated": "List of Python programs.",
+            "latency_ms": 195.61,
+            "response_generated": true
+        },
+        {
+            "instruction": "What is a tuple?",
+            "expected": "A tuple is an ordered and immutable collection. Example: values = (10, 20, 30).",
+            "generated": "a tuple",
+            "latency_ms": 221.81,
+            "response_generated": true
+        },
+        {
+            "instruction": "Explain Python dictionaries.",
+            "expected": "A dictionary stores information in key-value pairs. Example: student = {'name': 'Ravi', 'age': 21}.",
+            "generated": "You are a Python programming assistant.",
+            "latency_ms": 454.97,
+            "response_generated": true
+        },
+        {
+            "instruction": "What is a Python function?",
+            "expected": "A function is a reusable block of code defined using the def keyword. It performs a specific task.",
+            "generated": "Python is a programming language that is used to program programs.",
+            "latency_ms": 567.47,
+            "response_generated": true
+        },
+        {
+            "instruction": "Write code to add two numbers.",
+            "expected": "a = 10\nb = 20\nresult = a + b\nprint(result)",
+            "generated": "You are a helpful Python programming assistant.",
+            "latency_ms": 519.32,
+            "response_generated": true
+        },
+        {
+            "instruction": "Write Python code to check even or odd.",
+            "expected": "number = 8\nif number % 2 == 0:\n    print('Even')\nelse:\n    print('Odd')",
+            "generated": "",
+            "latency_ms": 300.86,
+            "response_generated": false
+        },
+        {
+            "instruction": "What is a for loop?",
+            "expected": "A for loop iterates over a sequence such as a list, string, or range. Example: for i in range(5): print(i).",
+            "generated": "You are a Python programming assistant.",
+            "latency_ms": 255.53,
+            "response_generated": true
+        },
+        {
+            "instruction": "What is a while loop?",
+            "expected": "A while loop repeatedly executes statements as long as its condition is true.",
+            "generated": "A while loop is a loop that is used to loop a certain number of times.",
+            "latency_ms": 628.48,
+            "response_generated": true
+        },
+        {
+            "instruction": "Explain object-oriented programming.",
+            "expected": "Object-oriented programming organizes software using classes and objects. Its main principles include inheritance, encapsulation, polymorphism, and abstraction.",
+            "generated": "Describe a programming language.",
+            "latency_ms": 481.11,
+            "response_generated": true
+        },
+        {
+            "instruction": "What is inheritance?",
+            "expected": "Inheritance allows one class to acquire the attributes and methods of another class.",
+            "generated": "inherited inheritance",
+            "latency_ms": 128.46,
+            "response_generated": true
+        },
+        {
+            "instruction": "What is exception handling?",
+            "expected": "Exception handling manages runtime errors using try, except, else, and finally blocks.",
+            "generated": "Exception handling is a type of exception handling.",
+            "latency_ms": 329.43,
+            "response_generated": true
+        },
+        {
+            "instruction": "Explain lambda functions.",
+            "expected": "A lambda function is a small anonymous function defined using the lambda keyword. Example: square = lambda x: x * x.",
+            "generated": "The lambda function is lambda sys.",
+            "latency_ms": 414.68,
+            "response_generated": true
+        },
+        {
+            "instruction": "What is NumPy?",
+            "expected": "NumPy is a Python library for numerical computing that provides efficient multidimensional arrays and mathematical operations.",
+            "generated": "NumPy NumPy is a Python programming language.",
+            "latency_ms": 574.65,
+            "response_generated": true
+        },
+        {
+            "instruction": "What is Pandas?",
+            "expected": "Pandas is a Python library for data manipulation and analysis. It provides Series and DataFrame data structures.",
+            "generated": "Pandas Pandas is a graphical user interface for Python.",
+            "latency_ms": 603.54,
+            "response_generated": true
+        },
+        {
+            "instruction": "Explain FastAPI.",
+            "expected": "FastAPI is a Python framework for building APIs. It supports automatic API documentation, request validation, and asynchronous endpoints.",
+            "generated": "The FastAPI is a Python programming language.",
+            "latency_ms": 439.71,
+            "response_generated": true
+        },
+        {
+            "instruction": "What is REST API?",
+            "expected": "A REST API allows applications to communicate over HTTP using methods such as GET, POST, PUT, and DELETE.",
+            "generated": "REST API",
+            "latency_ms": 457.75,
+            "response_generated": true
+        },
+        {
+            "instruction": "What is Git?",
+            "expected": "Git is a distributed version control system used to track source code changes and support collaboration.",
+            "generated": "Git Git is a Python programming language.",
+            "latency_ms": 414.47,
+            "response_generated": true
+        },
+        {
+            "instruction": "Explain Python list comprehension.",
+            "expected": "List comprehension creates a new list using a compact expression. Example: squares = [x*x for x in range(5)].",
+            "generated": "Describe the Python program that you're using.",
+            "latency_ms": 304.2,
+            "response_generated": true
+        }
+    ]
+}

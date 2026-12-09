@@ -1,0 +1,83 @@
+
+[
+  {
+    "instruction": "What is Python?",
+    "response": "Python is a high-level, interpreted programming language known for its readable syntax and wide range of applications."
+  },
+  {
+    "instruction": "Explain Python variables.",
+    "response": "Variables are names used to store data values. Example: age = 21 stores the integer 21 in a variable named age."
+  },
+  {
+    "instruction": "What is a Python list?",
+    "response": "A list is an ordered and mutable collection. Example: numbers = [10, 20, 30]."
+  },
+  {
+    "instruction": "What is a tuple?",
+    "response": "A tuple is an ordered and immutable collection. Example: values = (10, 20, 30)."
+  },
+  {
+    "instruction": "Explain Python dictionaries.",
+    "response": "A dictionary stores information in key-value pairs. Example: student = {'name': 'Ravi', 'age': 21}."
+  },
+  {
+    "instruction": "What is a Python function?",
+    "response": "A function is a reusable block of code defined using the def keyword. It performs a specific task."
+  },
+  {
+    "instruction": "Write code to add two numbers.",
+    "response": "a = 10\nb = 20\nresult = a + b\nprint(result)"
+  },
+  {
+    "instruction": "Write Python code to check even or odd.",
+    "response": "number = 8\nif number % 2 == 0:\n    print('Even')\nelse:\n    print('Odd')"
+  },
+  {
+    "instruction": "What is a for loop?",
+    "response": "A for loop iterates over a sequence such as a list, string, or range. Example: for i in range(5): print(i)."
+  },
+  {
+    "instruction": "What is a while loop?",
+    "response": "A while loop repeatedly executes statements as long as its condition is true."
+  },
+  {
+    "instruction": "Explain object-oriented programming.",
+    "response": "Object-oriented programming organizes software using classes and objects. Its main principles include inheritance, encapsulation, polymorphism, and abstraction."
+  },
+  {
+    "instruction": "What is inheritance?",
+    "response": "Inheritance allows one class to acquire the attributes and methods of another class."
+  },
+  {
+    "instruction": "What is exception handling?",
+    "response": "Exception handling manages runtime errors using try, except, else, and finally blocks."
+  },
+  {
+    "instruction": "Explain lambda functions.",
+    "response": "A lambda function is a small anonymous function defined using the lambda keyword. Example: square = lambda x: x * x."
+  },
+  {
+    "instruction": "What is NumPy?",
+    "response": "NumPy is a Python library for numerical computing that provides efficient multidimensional arrays and mathematical operations."
+  },
+  {
+    "instruction": "What is Pandas?",
+    "response": "Pandas is a Python library for data manipulation and analysis. It provides Series and DataFrame data structures."
+  },
+  {
+    "instruction": "Explain FastAPI.",
+    "response": "FastAPI is a Python framework for building APIs. It supports automatic API documentation, request validation, and asynchronous endpoints."
+  },
+  {
+    "instruction": "What is REST API?",
+    "response": "A REST API allows applications to communicate over HTTP using methods such as GET, POST, PUT, and DELETE."
+  },
+  {
+    "instruction": "What is Git?",
+    "response": "Git is a distributed version control system used to track source code changes and support collaboration."
+  },
+  {
+    "instruction": "Explain Python list comprehension.",
+    "response": "List comprehension creates a new list using a compact expression. Example: squares = [x*x for x in range(5)]."
+  }
+]
