@@ -1,0 +1,123 @@
+
+[
+  {
+    "instruction": "What is Python?",
+    "response": "Python is a high-level, interpreted programming language known for its simple syntax and readability."
+  },
+  {
+    "instruction": "Explain Python variables with an example.",
+    "response": "A variable stores a value in memory. Example: name = 'Hemanth' stores the text Hemanth in a variable called name."
+  },
+  {
+    "instruction": "What is a Python list?",
+    "response": "A list is an ordered and mutable collection of elements. Example: numbers = [10, 20, 30]."
+  },
+  {
+    "instruction": "Explain tuples in Python.",
+    "response": "A tuple is an ordered collection that cannot be modified after creation. Example: values = (10, 20, 30)."
+  },
+  {
+    "instruction": "What is a dictionary in Python?",
+    "response": "A dictionary stores data in key-value pairs. Example: student = {'name': 'Ravi', 'age': 21}."
+  },
+  {
+    "instruction": "Explain Python functions.",
+    "response": "A function is a reusable block of code that performs a particular task. It is defined using the def keyword."
+  },
+  {
+    "instruction": "Write Python code to add two numbers.",
+    "response": "a = 10\nb = 20\nresult = a + b\nprint(result)"
+  },
+  {
+    "instruction": "Write Python code to check whether a number is even or odd.",
+    "response": "number = 7\nif number % 2 == 0:\n    print('Even')\nelse:\n    print('Odd')"
+  },
+  {
+    "instruction": "Explain the difference between a list and a tuple.",
+    "response": "Lists are mutable, meaning their elements can be changed. Tuples are immutable, meaning their elements cannot be changed after creation."
+  },
+  {
+    "instruction": "What is a for loop?",
+    "response": "A for loop is used to iterate over a sequence such as a list, string, or range of numbers."
+  },
+  {
+    "instruction": "Write Python code to print numbers from 1 to 5.",
+    "response": "for i in range(1, 6):\n    print(i)"
+  },
+  {
+    "instruction": "What is a while loop?",
+    "response": "A while loop repeatedly executes a block of code as long as its condition remains true."
+  },
+  {
+    "instruction": "Explain object-oriented programming.",
+    "response": "Object-oriented programming is a programming approach based on classes and objects. It supports concepts such as inheritance, encapsulation, polymorphism, and abstraction."
+  },
+  {
+    "instruction": "What is a Python class?",
+    "response": "A class is a blueprint for creating objects. It defines attributes and methods that its objects can use."
+  },
+  {
+    "instruction": "What is inheritance in Python?",
+    "response": "Inheritance allows a child class to reuse and extend the properties and methods of a parent class."
+  },
+  {
+    "instruction": "Explain exception handling.",
+    "response": "Exception handling manages runtime errors using try, except, else, and finally blocks."
+  },
+  {
+    "instruction": "What is the purpose of the len function?",
+    "response": "The len function returns the number of elements in a collection or the number of characters in a string."
+  },
+  {
+    "instruction": "Write Python code to reverse a string.",
+    "response": "text = 'Python'\nreversed_text = text[::-1]\nprint(reversed_text)"
+  },
+  {
+    "instruction": "Explain Python modules.",
+    "response": "A module is a Python file containing reusable functions, classes, or variables that can be imported into another Python program."
+  },
+  {
+    "instruction": "What is a lambda function?",
+    "response": "A lambda function is a small anonymous function created using the lambda keyword. Example: square = lambda x: x * x."
+  },
+  {
+    "instruction": "Explain the difference between == and =.",
+    "response": "The = operator assigns a value to a variable, while == checks whether two values are equal."
+  },
+  {
+    "instruction": "Write Python code to find the largest of two numbers.",
+    "response": "a = 15\nb = 25\nprint(max(a, b))"
+  },
+  {
+    "instruction": "What is a Python string?",
+    "response": "A string is a sequence of characters enclosed in single quotes, double quotes, or triple quotes."
+  },
+  {
+    "instruction": "Explain the break statement.",
+    "response": "The break statement immediately terminates the nearest enclosing loop."
+  },
+  {
+    "instruction": "Explain the continue statement.",
+    "response": "The continue statement skips the remaining statements in the current loop iteration and moves to the next iteration."
+  },
+  {
+    "instruction": "What is NumPy?",
+    "response": "NumPy is a Python library used for numerical computing. It provides efficient multidimensional arrays and mathematical operations."
+  },
+  {
+    "instruction": "What is Pandas?",
+    "response": "Pandas is a Python library used for data manipulation and analysis. It provides data structures such as Series and DataFrame."
+  },
+  {
+    "instruction": "What is an API?",
+    "response": "An API is an Application Programming Interface that allows different software applications to communicate with each other."
+  },
+  {
+    "instruction": "What is FastAPI?",
+    "response": "FastAPI is a Python web framework used to build APIs with automatic documentation and data validation."
+  },
+  {
+    "instruction": "Explain the purpose of Git.",
+    "response": "Git is a distributed version control system used to track code changes and collaborate on software projects."
+  }
+]
